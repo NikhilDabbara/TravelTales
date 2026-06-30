@@ -44,10 +44,11 @@ TravelTales/
 ├── styles_1.css         # Map page styles
 ├── styles_2.css         # Map page styles (variant)
 ├── image/               # Destination images and map marker icon
-└── logos/                # Site logos
+└── logos/               # Site logos
+└── README.md            # A Readme file
 ```
 
-## Getting Started
+## Getting Started 
 
 This is a static front-end project with no build step or backend — it can be run directly in a browser.
 
@@ -63,6 +64,9 @@ This is a static front-end project with no build step or backend — it can be r
    python3 -m http.server
    ```
 3. Navigate from the landing page → Login → Home → search a destination to try the interactive map.
+
+## Accessing the online web page
+- To open TravelTales, go to ([TravelTales](https://nikhildabbara.github.io/TravelTales/))
 
 ## Notes
 
